@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Раф в кремовой крапчатой кружке с сердечком на пенке">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="222" rx="95" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- большая кремовая крапчатая кружка -->
+  <path d="M130 108 Q130 200 158 218 Q200 238 242 218 Q270 200 270 108 Z" fill="#FAF3E7"/>
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#FAF3E7" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M136 192 Q146 214 168 224 Q200 236 232 224 Q254 214 264 192 Q262 206 242 218 Q200 238 158 218 Q138 206 136 192 Z" fill="#C4622D"/>
+  <!-- крапинки -->
+  <g fill="#B08A5E" opacity=".8">
+    <circle cx="150" cy="140" r="2.5"/><circle cx="246" cy="132" r="2"/><circle cx="160" cy="168" r="2"/>
+    <circle cx="238" cy="172" r="2.5"/><circle cx="200" cy="120" r="2"/>
+  </g>
+  <!-- раф: карамельный напиток -->
+  <ellipse cx="200" cy="108" rx="70" ry="15" fill="#BC8449"/>
+  <!-- гладкая молочная пенка -->
+  <ellipse cx="200" cy="106" rx="62" ry="12" fill="#F6EDD8"/>
+  <!-- сердечко-латте-арт -->
+  <path d="M200 102 C196 96 188 96 188 102 C188 106 194 110 200 114 C206 110 212 106 212 102 C212 96 204 96 200 102 Z" fill="#FFFFFF"/>
+  <path d="M200 102 C196 96 188 96 188 102" stroke="#EFE0C8" stroke-width="1.5" fill="none"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M172 82 Q166 64 172 46"/>
+    <path d="M228 82 Q222 64 228 46"/>
+  </g>
+  <!-- зёрна -->
+  <g>
+    <ellipse cx="108" cy="236" rx="12" ry="8" transform="rotate(-18 108 236)" fill="#6E4426"/>
+    <path d="M101 233 Q108 236 115 233" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="306" cy="238" rx="12" ry="8" transform="rotate(15 306 238)" fill="#6E4426"/>
+    <path d="M299 235 Q306 238 313 235" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

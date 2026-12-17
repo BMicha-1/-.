@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Круассан на пергаменте">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#E39B54"/>
+      <stop offset="1" stop-color="#B96B2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L120 0 L40 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="290" cy="60" rx="40" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- пергамент -->
+  <path d="M64 216 Q54 158 104 128 Q150 100 240 108 Q330 116 338 172 Q344 226 276 234 Q168 246 118 238 Q70 236 64 216 Z" fill="#EAD9BC"/>
+  <g stroke="#D9BE96" stroke-width="2.5" fill="none" opacity=".8" stroke-linecap="round">
+    <path d="M96 138 Q126 158 132 196"/>
+    <path d="M300 130 Q318 150 314 186"/>
+    <path d="M120 226 Q160 236 200 232"/>
+  </g>
+  <!-- тень -->
+  <ellipse cx="200" cy="216" rx="110" ry="14" fill="#3E2716" opacity=".14"/>
+  <!-- круассан -->
+  <path d="M200 116
+           C246 114 284 138 291 176
+           C295 199 284 214 267 215
+           C254 216 245 207 240 197
+           C224 214 176 214 160 197
+           C155 207 146 216 133 215
+           C116 214 105 199 109 176
+           C116 138 154 114 200 116 Z" fill="url(#gold)"/>
+  <!-- верхний блик -->
+  <path d="M172 122 Q200 114 228 122" stroke="#F2C68C" stroke-width="9" fill="none" stroke-linecap="round" opacity=".85"/>
+  <!-- сегменты-слои -->
+  <g stroke="#A5501F" stroke-width="4.5" fill="none" stroke-linecap="round" opacity=".9">
+    <path d="M168 122 Q160 166 168 204"/>
+    <path d="M232 122 Q240 166 232 204"/>
+    <path d="M146 136 Q138 168 148 196"/>
+    <path d="M254 136 Q262 168 252 196"/>
+  </g>
+  <!-- закрученные кончики -->
+  <g fill="#F2C68C">
+    <ellipse cx="122" cy="196" rx="13" ry="9" transform="rotate(-18 122 196)"/>
+    <ellipse cx="278" cy="196" rx="13" ry="9" transform="rotate(18 278 196)"/>
+  </g>
+  <g stroke="#A5501F" stroke-width="3.5" fill="none" stroke-linecap="round" opacity=".85">
+    <path d="M133 214 q-15 -3 -13 -18 q2 -12 15 -10"/>
+    <path d="M267 214 q15 -3 13 -18 q-2 -12 -15 -10"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#B96B2E">
+    <circle cx="150" cy="228" r="3"/>
+    <circle cx="168" cy="232" r="2.5"/>
+    <circle cx="248" cy="226" r="3"/>
+    <circle cx="262" cy="232" r="2"/>
+    <circle cx="200" cy="238" r="2.5"/>
+  </g>
+</svg>

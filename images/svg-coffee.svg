@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Чашка капучино с латте-артом в виде листа">
+  <defs>
+    <linearGradient id="coffee" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C08A5A"/>
+      <stop offset="1" stop-color="#8A5A34"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L20 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="310" cy="55" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- деревянный столешница-поднос -->
+  <rect y="210" width="400" height="90" fill="#7A4E30"/>
+  <rect y="210" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="100" y1="218" x2="100" y2="300"/>
+    <line x1="230" y1="218" x2="230" y2="300"/>
+    <line x1="330" y1="218" x2="330" y2="300"/>
+  </g>
+  <!-- круглая деревянная подставка -->
+  <ellipse cx="185" cy="252" rx="98" ry="30" fill="#8A5A34"/>
+  <ellipse cx="185" cy="248" rx="98" ry="30" fill="#9A6236"/>
+  <ellipse cx="185" cy="248" rx="82" ry="24" fill="none" stroke="#6E4426" stroke-width="2.5" opacity=".5"/>
+  <!-- блюдце -->
+  <ellipse cx="185" cy="238" rx="80" ry="17" fill="#FAF3E7"/>
+  <ellipse cx="185" cy="234" rx="62" ry="12" fill="#EFE0C8"/>
+  <!-- тень чашки -->
+  <ellipse cx="185" cy="240" rx="46" ry="9" fill="#3E2716" opacity=".16"/>
+  <!-- чашка -->
+  <path d="M127 118 Q127 206 155 226 Q185 244 215 226 Q243 206 243 118 Z" fill="#FAF3E7"/>
+  <!-- терракотовое дно -->
+  <path d="M133 190 Q140 214 162 224 Q185 234 208 224 Q230 214 237 190 Q237 206 215 226 Q185 244 155 226 Q133 206 133 190 Z" fill="#C4622D"/>
+  <path d="M133 196 Q142 218 164 228 Q185 236 206 228 Q228 218 237 196 Q234 212 215 226 Q185 244 155 226 Q136 212 133 196 Z" fill="#A54F22"/>
+  <!-- крапинки на кремовой части -->
+  <g fill="#B08A5E" opacity=".8">
+    <circle cx="148" cy="150" r="2.5"/>
+    <circle cx="222" cy="142" r="2"/>
+    <circle cx="158" cy="170" r="2"/>
+    <circle cx="216" cy="176" r="2.5"/>
+    <circle cx="185" cy="128" r="2"/>
+  </g>
+  <!-- кофе -->
+  <ellipse cx="185" cy="118" rx="58" ry="13" fill="url(#coffee)"/>
+  <ellipse cx="185" cy="118" rx="52" ry="10.5" fill="#D39058"/>
+  <!-- латте-арт: лист -->
+  <g stroke="#FAF3E7" fill="none" stroke-linecap="round">
+    <path d="M185 112 L185 124" stroke-width="3"/>
+    <path d="M185 114 Q176 112 172 117" stroke-width="2.5"/>
+    <path d="M185 114 Q194 112 198 117" stroke-width="2.5"/>
+    <path d="M185 118 Q178 116 174 121" stroke-width="2.5"/>
+    <path d="M185 118 Q192 116 196 121" stroke-width="2.5"/>
+    <path d="M185 112 Q183 109 185 106" stroke-width="2"/>
+  </g>
+  <!-- ручка -->
+  <path d="M243 138 Q272 136 268 166 Q264 192 236 196" stroke="#FAF3E7" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M243 138 Q272 136 268 166 Q264 192 236 196" stroke="#C4622D" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M158 92 Q152 74 158 56"/>
+    <path d="M185 86 Q179 64 185 44"/>
+    <path d="M212 92 Q206 74 212 56"/>
+  </g>
+  <!-- зёрна кофе -->
+  <g>
+    <ellipse cx="300" cy="246" rx="13" ry="9" transform="rotate(-20 300 246)" fill="#6E4426"/>
+    <path d="M292 242 Q300 246 308 242" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="326" cy="262" rx="13" ry="9" transform="rotate(25 326 262)" fill="#6E4426"/>
+    <path d="M318 258 Q326 262 334 258" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="288" cy="270" rx="12" ry="8" transform="rotate(8 288 270)" fill="#6E4426"/>
+    <path d="M280 266 Q288 270 296 266" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

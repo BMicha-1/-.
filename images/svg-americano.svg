@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Американо в терракотово-коричневой кружке">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="222" rx="95" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- терракотовая керамическая кружка -->
+  <path d="M130 108 Q130 200 158 218 Q200 238 242 218 Q270 200 270 108 Z" fill="#A5501F"/>
+  <!-- блик на теле -->
+  <path d="M142 130 Q140 180 152 200" stroke="#C4622D" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>
+  <!-- ручка -->
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#A5501F" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#7A3C18" stroke-width="5" fill="none" stroke-linecap="round" opacity=".5"/>
+  <!-- чёрный кофе -->
+  <ellipse cx="200" cy="108" rx="70" ry="15" fill="#3E2716"/>
+  <ellipse cx="200" cy="106" rx="62" ry="12" fill="#4A2E18"/>
+  <!-- тонкая крема по краю -->
+  <ellipse cx="200" cy="106" rx="62" ry="12" fill="none" stroke="#C8963E" stroke-width="2.5" opacity=".7"/>
+  <ellipse cx="176" cy="104" rx="14" ry="4.5" fill="#D9A94E" opacity=".6"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M172 82 Q166 64 172 46"/>
+    <path d="M200 76 Q194 54 200 34"/>
+    <path d="M228 82 Q222 64 228 46"/>
+  </g>
+  <!-- зёрна -->
+  <g>
+    <ellipse cx="306" cy="238" rx="13" ry="9" transform="rotate(-20 306 238)" fill="#6E4426"/>
+    <path d="M298 234 Q306 238 314 234" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="334" cy="254" rx="12" ry="8" transform="rotate(18 334 254)" fill="#6E4426"/>
+    <path d="M326 251 Q334 254 342 251" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ватрушка с творогом">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L22 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- стол -->
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="120" y1="220" x2="120" y2="300"/><line x1="250" y1="220" x2="250" y2="300"/>
+  </g>
+  <!-- пергамент -->
+  <path d="M76 216 Q68 170 116 144 Q176 120 276 126 Q336 132 338 178 Q340 226 276 234 Q166 244 116 238 Q80 236 76 216 Z" fill="#EAD9BC"/>
+  <g stroke="#D9BE96" stroke-width="2.5" fill="none" opacity=".8" stroke-linecap="round">
+    <path d="M106 152 Q136 168 144 202"/><path d="M306 148 Q322 166 318 194"/>
+  </g>
+  <ellipse cx="200" cy="212" rx="100" ry="12" fill="#3E2716" opacity=".14"/>
+  <!-- ватрушка: румяный бортик -->
+  <ellipse cx="200" cy="192" rx="88" ry="36" fill="#C08650"/>
+  <!-- творожная начинка -->
+  <ellipse cx="200" cy="188" rx="62" ry="22" fill="#F6EDD8"/>
+  <ellipse cx="200" cy="185" rx="56" ry="19" fill="#FBF5E4"/>
+  <!-- текстура творога -->
+  <g fill="#E8DCC0">
+    <circle cx="176" cy="180" r="4"/><circle cx="196" cy="176" r="4.5"/><circle cx="218" cy="180" r="4"/>
+    <circle cx="188" cy="190" r="4"/><circle cx="212" cy="192" r="4.5"/><circle cx="230" cy="188" r="3.5"/><circle cx="168" cy="190" r="3.5"/>
+  </g>
+  <!-- румяная кайма -->
+  <g stroke="#8A5228" stroke-width="6" fill="none" opacity=".7">
+    <path d="M118 182 Q140 160 178 156" stroke-linecap="round"/>
+    <path d="M226 156 Q264 160 284 184" stroke-linecap="round"/>
+  </g>
+  <!-- блик на бортике -->
+  <path d="M126 196 Q200 232 276 194" stroke="#D89B60" stroke-width="6" fill="none" stroke-linecap="round" opacity=".6"/>
+  <!-- сахарная пудра -->
+  <g fill="#FFFDF5">
+    <circle cx="184" cy="172" r="2"/><circle cx="204" cy="168" r="2.5"/><circle cx="222" cy="174" r="2"/>
+    <circle cx="192" cy="182" r="2"/><circle cx="214" cy="184" r="2.5"/><circle cx="236" cy="182" r="2"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#9A6236">
+    <circle cx="146" cy="228" r="3"/><circle cx="170" cy="232" r="2.5"/><circle cx="250" cy="226" r="3"/>
+  </g>
+</svg>

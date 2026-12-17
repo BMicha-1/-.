@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Горячий шоколад со сливками и шоколадной стружкой">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="222" rx="95" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- кремовая крапчатая кружка -->
+  <path d="M130 108 Q130 200 158 218 Q200 238 242 218 Q270 200 270 108 Z" fill="#FAF3E7"/>
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#FAF3E7" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <path d="M136 190 Q146 214 168 224 Q200 236 232 224 Q254 214 264 190 Q262 206 242 218 Q200 238 158 218 Q138 206 136 190 Z" fill="#C4622D"/>
+  <!-- крапинки -->
+  <g fill="#B08A5E" opacity=".8">
+    <circle cx="150" cy="140" r="2.5"/><circle cx="246" cy="132" r="2"/><circle cx="160" cy="168" r="2"/><circle cx="238" cy="172" r="2.5"/>
+  </g>
+  <!-- шоколад -->
+  <ellipse cx="200" cy="108" rx="70" ry="15" fill="#4A2E18"/>
+  <ellipse cx="200" cy="106" rx="62" ry="12" fill="#5C3A21"/>
+  <!-- шапка взбитых сливок -->
+  <path d="M160 100 Q160 74 186 72 Q192 56 210 60 Q226 52 236 68 Q252 70 246 88 Q244 98 240 102 Z" fill="#FFFFFF"/>
+  <path d="M170 98 Q172 82 186 78" stroke="#F6EDD8" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <!-- шоколадная стружка -->
+  <g stroke="#6E4426" stroke-width="3" stroke-linecap="round">
+    <line x1="192" y1="66" x2="200" y2="58"/>
+    <line x1="208" y1="68" x2="216" y2="62"/>
+    <line x1="220" y1="74" x2="228" y2="70"/>
+    <line x1="184" y1="76" x2="190" y2="70"/>
+  </g>
+  <g fill="#6E4426">
+    <ellipse cx="198" cy="76" rx="4" ry="2.5" transform="rotate(-15 198 76)"/>
+    <ellipse cx="216" cy="78" rx="4" ry="2.5" transform="rotate(20 216 78)"/>
+  </g>
+  <!-- долька шоколада -->
+  <g>
+    <rect x="118" y="238" width="26" height="18" rx="3" fill="#5C3A21" transform="rotate(-8 131 247)"/>
+    <line x1="124" y1="241" x2="124" y2="252" stroke="#3E2716" stroke-width="2"/>
+    <line x1="132" y1="240" x2="132" y2="251" stroke="#3E2716" stroke-width="2"/>
+  </g>
+</svg>

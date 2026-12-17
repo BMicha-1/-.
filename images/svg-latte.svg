@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Латте в высоком стеклянном стакане со слоями и латте-артом">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="224" rx="70" ry="10" fill="#3E2716" opacity=".16"/>
+  <!-- высокий стеклянный стакан, слегка сужающийся -->
+  <path d="M154 84 L162 216 Q166 228 200 230 Q234 228 238 216 L246 84 Z" fill="#F6EDD8" opacity=".3"/>
+  <!-- контур -->
+  <path d="M154 84 L162 216 Q166 228 200 230 Q234 228 238 216 L246 84" stroke="#E3D3BC" stroke-width="3" fill="none"/>
+  <ellipse cx="200" cy="84" rx="46" ry="10" fill="none" stroke="#E3D3BC" stroke-width="3"/>
+  <!-- толстое стеклянное дно -->
+  <path d="M164 200 Q168 224 200 226 Q232 224 236 200 L238 216 Q234 228 200 230 Q166 228 162 216 Z" fill="#EFE0C8" opacity=".9"/>
+  <!-- нижний слой: молоко -->
+  <path d="M164 170 Q166 216 200 224 Q234 216 236 170 Z" fill="#FBF5E4"/>
+  <!-- средний слой: карамельный кофе -->
+  <path d="M161 130 Q162 170 164 170 L236 170 Q238 170 239 130 Z" fill="#BC8449"/>
+  <!-- верхний слой: пенка -->
+  <path d="M157 100 Q158 130 161 130 L239 130 Q242 130 243 100 Z" fill="#F6EDD8"/>
+  <!-- граница слоёв -->
+  <line x1="162" y1="130" x2="238" y2="130" stroke="#FAF3E7" stroke-width="2" opacity=".7"/>
+  <line x1="164" y1="170" x2="236" y2="170" stroke="#FAF3E7" stroke-width="2" opacity=".7"/>
+  <!-- латте-арт: веточка на пенке -->
+  <g stroke="#FFFFFF" fill="none" stroke-linecap="round">
+    <path d="M200 90 L200 104" stroke-width="3"/>
+    <path d="M200 94 Q192 92 189 97" stroke-width="2.5"/>
+    <path d="M200 94 Q208 92 211 97" stroke-width="2.5"/>
+    <path d="M200 99 Q193 97 190 102" stroke-width="2.5"/>
+    <path d="M200 99 Q207 97 210 102" stroke-width="2.5"/>
+  </g>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M180 64 Q175 48 180 32"/>
+    <path d="M220 64 Q215 48 220 32"/>
+  </g>
+  <!-- зёрна -->
+  <g>
+    <ellipse cx="308" cy="240" rx="13" ry="9" transform="rotate(-20 308 240)" fill="#6E4426"/>
+    <path d="M300 236 Q308 240 316 236" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="336" cy="254" rx="12" ry="8" transform="rotate(18 336 254)" fill="#6E4426"/>
+    <path d="M328 251 Q336 254 344 251" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

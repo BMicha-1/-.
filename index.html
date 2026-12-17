@@ -1,0 +1,1140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Тесто &amp; Точка — пекарня-кофейня</title>
+<meta name="description" content="Тесто & Точка — пекарня-кофейня с душой. Хлеб на закваске, круассаны из слоёного теста и кофе.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=PT+Sans:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --terra:#C4622D;
+  --terra-dark:#A54F22;
+  --terra-soft:#E8A87C;
+  --cream:#FAF3E7;
+  --cream-deep:#F3E7D3;
+  --brown:#5C3A21;
+  --brown-deep:#3E2716;
+  --brown-soft:#8A6247;
+  --line:#E3D3BC;
+  --shadow:0 20px 50px rgba(62,39,22,.14);
+  --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'PT Sans',sans-serif;
+  background:var(--cream);
+  color:var(--brown);
+  line-height:1.6;
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+h1,h2,h3,.brand-name{font-family:'Playfair Display',serif}
+.container{width:min(1180px,92%);margin:0 auto}
+.section{padding:90px 0}
+
+/* ---------- Кнопки ---------- */
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  padding:15px 34px;border-radius:999px;border:none;cursor:pointer;
+  font-family:'PT Sans',sans-serif;font-size:17px;font-weight:700;
+  transition:transform .25s,box-shadow .25s,background .25s,color .25s;
+  text-decoration:none;
+}
+.btn-primary{background:var(--terra);color:var(--cream);box-shadow:0 10px 26px rgba(196,98,45,.35)}
+.btn-primary:hover{background:var(--terra-dark);transform:translateY(-3px);box-shadow:0 16px 32px rgba(196,98,45,.42)}
+.btn-ghost{background:transparent;color:var(--brown);border:2px solid var(--brown)}
+.btn-ghost:hover{background:var(--brown);color:var(--cream);transform:translateY(-3px)}
+
+/* ---------- Шапка ---------- */
+header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(250,243,231,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:14px 0}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo svg{width:62px;height:62px;flex-shrink:0}
+.brand-name{font-size:24px;font-weight:900;color:var(--terra);letter-spacing:.3px;white-space:nowrap}
+nav ul{display:flex;gap:32px;list-style:none}
+nav a{
+  color:var(--brown);text-decoration:none;font-weight:700;font-size:16.5px;
+  position:relative;padding:6px 2px;transition:color .25s;
+}
+nav a::after{
+  content:"";position:absolute;left:0;bottom:0;height:3px;width:0;
+  background:var(--terra);border-radius:3px;transition:width .3s;
+}
+nav a:hover{color:var(--terra)}
+nav a:hover::after{width:100%}
+.header-cta{padding:12px 26px;font-size:16px}
+
+/* ---------- Кнопка звука ---------- */
+.sound-toggle{
+  width:44px;height:44px;border-radius:50%;flex-shrink:0;
+  border:1.5px solid var(--line);background:var(--cream-deep);cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:background .25s,border-color .25s,transform .25s;
+}
+.sound-toggle svg{width:20px;height:20px;stroke:var(--brown)}
+.sound-toggle:hover{background:var(--terra-soft);border-color:var(--terra-soft);transform:scale(1.06)}
+.sound-toggle.off svg{stroke:#B0A18C}
+.sound-toggle .icon-on{display:block}
+.sound-toggle .icon-off{display:none}
+.sound-toggle.off .icon-on{display:none}
+.sound-toggle.off .icon-off{display:block}
+
+/* ---------- Бургер-меню (телефон) ---------- */
+.burger{
+  display:none;width:44px;height:44px;border-radius:12px;
+  border:1.5px solid var(--line);background:var(--cream-deep);cursor:pointer;
+  flex-direction:column;align-items:center;justify-content:center;gap:5px;
+  transition:background .25s;
+}
+.burger span{width:20px;height:2.5px;border-radius:2px;background:var(--brown);transition:transform .3s,opacity .3s}
+.burger.open span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.mobile-nav{
+  display:none;position:sticky;top:87px;z-index:49;
+  background:var(--cream);border-bottom:1px solid var(--line);
+  padding:18px 0 24px;
+}
+.mobile-nav ul{list-style:none;display:grid;gap:4px}
+.mobile-nav a{
+  display:block;padding:13px 6px;color:var(--brown);text-decoration:none;
+  font-weight:700;font-size:17px;border-bottom:1px solid var(--line);
+}
+.mobile-nav a:hover{color:var(--terra)}
+.mobile-nav.show{display:block}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;min-height:calc(100vh - 88px);
+  display:flex;align-items:center;
+  background:var(--cream);
+  overflow:hidden;
+}
+.hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center}
+.hero-overlay{
+  position:absolute;inset:0;
+  background:linear-gradient(90deg, rgba(250,243,231,.97) 0%, rgba(250,243,231,.93) 38%, rgba(250,243,231,.55) 62%, rgba(250,243,231,.05) 100%);
+}
+.hero-content{position:relative;z-index:2;max-width:640px;padding:70px 0}
+.hero-kicker{
+  display:inline-flex;align-items:center;gap:10px;
+  background:var(--cream-deep);border:1px solid var(--line);
+  color:var(--terra-dark);font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;font-size:13px;
+  padding:9px 20px;border-radius:999px;margin-bottom:26px;
+}
+.hero h1{
+  font-size:clamp(42px,5.4vw,72px);font-weight:900;line-height:1.08;color:var(--brown-deep);
+  margin-bottom:24px;
+}
+.hero h1 em{font-style:italic;color:var(--terra)}
+.hero-benefits{list-style:none;margin:0 0 36px;display:grid;gap:14px}
+.hero-benefits li{display:flex;gap:14px;align-items:flex-start;font-size:18.5px;color:var(--brown)}
+.hero-benefits .dot{
+  flex-shrink:0;width:26px;height:26px;border-radius:50%;
+  background:var(--terra);color:var(--cream);
+  display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;
+  margin-top:2px;
+}
+.hero-actions{display:flex;gap:18px;flex-wrap:wrap}
+
+/* ---------- О компании ---------- */
+.about{background:var(--cream)}
+.about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
+.about-badge{
+  display:inline-block;background:var(--terra);color:var(--cream);
+  font-weight:700;letter-spacing:1.5px;text-transform:uppercase;font-size:13px;
+  padding:9px 20px;border-radius:999px;margin-bottom:24px;
+}
+.about h2{font-size:clamp(32px,3.6vw,48px);font-weight:900;color:var(--brown-deep);line-height:1.15;margin-bottom:26px}
+.about p{font-size:18px;color:var(--brown-soft);margin-bottom:18px}
+.about p strong{color:var(--terra-dark)}
+.about-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}
+.stat{
+  background:var(--cream-deep);border:1px solid var(--line);
+  border-radius:var(--radius);padding:24px 18px;text-align:center;
+}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:36px;font-weight:900;color:var(--terra);line-height:1.1}
+.stat span{font-size:14.5px;color:var(--brown-soft)}
+.about-media{position:relative}
+.about-media img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/5;object-fit:cover;width:100%}
+.about-quote{
+  position:absolute;left:-30px;bottom:34px;max-width:290px;
+  background:var(--brown);color:var(--cream);
+  border-radius:18px;padding:22px 24px;font-size:16px;font-style:italic;
+  box-shadow:var(--shadow);
+}
+.about-quote b{display:block;font-style:normal;color:var(--terra-soft);margin-top:8px;font-size:14px}
+
+/* ---------- Услуги ---------- */
+.services{background:linear-gradient(180deg,var(--cream-deep) 0%,var(--cream) 100%)}
+.section-head{text-align:center;max-width:660px;margin:0 auto 56px}
+.section-head .tag{
+  display:inline-block;color:var(--terra-dark);font-weight:700;letter-spacing:1.5px;
+  text-transform:uppercase;font-size:13px;margin-bottom:14px;
+}
+.section-head h2{font-size:clamp(32px,3.6vw,48px);font-weight:900;color:var(--brown-deep);line-height:1.15;margin-bottom:16px}
+.section-head p{font-size:18px;color:var(--brown-soft)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:38px 32px;position:relative;overflow:hidden;
+  transition:transform .3s,box-shadow .3s;
+}
+.card:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.card::before{
+  content:"";position:absolute;top:0;left:0;right:0;height:5px;
+  background:linear-gradient(90deg,var(--terra),var(--terra-soft));
+}
+.card .icon{
+  width:66px;height:66px;border-radius:18px;
+  background:var(--cream-deep);border:1px solid var(--line);
+  display:flex;align-items:center;justify-content:center;margin-bottom:24px;
+}
+.card .icon svg{width:34px;height:34px}
+.card h3{font-size:23px;font-weight:700;color:var(--brown-deep);margin-bottom:12px}
+.card p{font-size:16.5px;color:var(--brown-soft)}
+.card .num{
+  position:absolute;top:22px;right:26px;
+  font-family:'Playfair Display',serif;font-size:44px;font-weight:900;
+  color:var(--cream-deep);line-height:1;
+}
+
+/* ---------- Витрина ассортимента ---------- */
+.showcase{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-deep) 100%)}
+.showcase-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.product{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.product:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.product-img{aspect-ratio:4/3;overflow:hidden;background:var(--cream-deep)}
+.product-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.product:hover .product-img img{transform:scale(1.05)}
+.product-body{padding:22px 24px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.product-body h3{font-size:20px;font-weight:700;color:var(--brown-deep)}
+.product-body p{font-size:15px;color:var(--brown-soft);flex:1}
+.product-meta{display:flex;align-items:center;justify-content:space-between;margin-top:6px}
+.product-price{
+  font-family:'Playfair Display',serif;font-weight:900;font-size:22px;color:var(--terra);
+}
+.product-tag{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--terra-dark);background:var(--cream-deep);border:1px solid var(--line);
+  padding:4px 12px;border-radius:999px;
+}
+
+/* ---------- Меню кофе ---------- */
+.coffee-menu{background:var(--cream)}
+.coffee-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.coffee-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s;
+}
+.coffee-item:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.coffee-img{aspect-ratio:4/3;overflow:hidden;background:var(--cream-deep)}
+.coffee-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.coffee-item:hover .coffee-img img{transform:scale(1.05)}
+.coffee-body{padding:16px 18px 18px;text-align:center;display:flex;flex-direction:column;gap:4px;flex:1}
+.coffee-body h3{
+  font-size:16.5px;font-weight:900;color:var(--brown-deep);
+  text-transform:uppercase;letter-spacing:.5px;font-family:'PT Sans',sans-serif;
+}
+.coffee-body .coffee-price{
+  font-family:'Playfair Display',serif;font-weight:900;font-size:21px;color:var(--terra);margin-top:auto;
+}
+
+/* ---------- Отзывы ---------- */
+.reviews{background:var(--brown-deep);color:var(--cream)}
+.reviews .section-head h2{color:var(--cream)}
+.reviews .section-head p{color:#CBB89E}
+.reviews .section-head .tag{color:var(--terra-soft)}
+.review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.review{
+  background:rgba(250,243,231,.06);border:1px solid rgba(250,243,231,.14);
+  border-radius:var(--radius);padding:34px 30px;position:relative;
+  transition:background .3s,transform .3s;
+}
+.review:hover{background:rgba(250,243,231,.1);transform:translateY(-6px)}
+.stars{color:var(--terra-soft);font-size:19px;letter-spacing:3px;margin-bottom:16px}
+.review p{font-size:16.5px;line-height:1.7;color:#EFE3CD;font-style:italic;margin-bottom:22px}
+.review-author{display:flex;align-items:center;gap:14px}
+.avatar{
+  width:48px;height:48px;border-radius:50%;flex-shrink:0;
+  background:var(--terra);color:var(--cream);
+  display:flex;align-items:center;justify-content:center;
+  font-weight:700;font-size:17px;
+}
+.review-author b{display:block;font-size:16px;color:var(--cream)}
+.review-author span{font-size:13.5px;color:#CBB89E}
+.review-mark{
+  position:absolute;top:20px;right:26px;
+  font-family:'Playfair Display',serif;font-size:70px;font-weight:900;
+  color:rgba(232,168,124,.25);line-height:1;
+}
+
+/* ---------- Галерея ---------- */
+.gallery{background:var(--cream)}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.gallery-item{
+  border-radius:var(--radius);overflow:hidden;position:relative;
+  border:1px solid var(--line);background:#fff;
+  transition:transform .35s,box-shadow .35s;
+  aspect-ratio:4/3;
+}
+.gallery-item:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:var(--shadow)}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.gallery-item:hover img{transform:scale(1.05)}
+.gallery-item .caption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent, rgba(62,39,22,.82));
+  color:var(--cream);padding:34px 18px 16px;font-size:15px;font-weight:700;
+  opacity:0;transition:opacity .35s;
+}
+.gallery-item:hover .caption{opacity:1}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:var(--cream);
+  position:relative;overflow:hidden;
+}
+.cta-banner{
+  background:linear-gradient(120deg,var(--terra) 0%,var(--terra-dark) 100%);
+  border-radius:28px;padding:70px 60px;
+  display:flex;align-items:center;justify-content:space-between;gap:40px;
+  box-shadow:var(--shadow);position:relative;overflow:hidden;
+}
+.cta-banner::after{
+  content:"";position:absolute;right:-80px;top:-80px;width:320px;height:320px;
+  border-radius:50%;background:rgba(250,243,231,.12);
+}
+.cta-banner::before{
+  content:"";position:absolute;right:60px;bottom:-120px;width:260px;height:260px;
+  border-radius:50%;background:rgba(250,243,231,.08);
+}
+.cta-text{max-width:560px;position:relative;z-index:2}
+.cta-text h2{font-size:clamp(28px,3.2vw,42px);font-weight:900;color:var(--cream);line-height:1.2;margin-bottom:14px}
+.cta-text p{color:#F6DEC7;font-size:17.5px}
+.cta-banner .btn{background:var(--cream);color:var(--terra-dark);position:relative;z-index:2;flex-shrink:0}
+.cta-banner .btn:hover{transform:translateY(-3px);box-shadow:0 16px 32px rgba(62,39,22,.3)}
+
+/* ---------- Футер ---------- */
+footer{background:var(--brown-deep);color:#CBB89E;padding:44px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-brand{display:flex;align-items:center;gap:12px}
+.footer-brand svg{width:40px;height:40px}
+.footer-brand span{font-family:'Playfair Display',serif;font-weight:900;color:var(--cream);font-size:19px}
+footer p{font-size:14.5px}
+
+/* ---------- Модальное окно ---------- */
+.modal-overlay{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(62,39,22,.6);backdrop-filter:blur(6px);
+  display:flex;align-items:center;justify-content:center;padding:20px;
+  opacity:0;pointer-events:none;transition:opacity .3s;
+}
+.modal-overlay.open{opacity:1;pointer-events:auto}
+.modal{
+  background:var(--cream);border-radius:26px;max-width:520px;width:100%;
+  padding:46px 42px 40px;position:relative;
+  transform:translateY(30px) scale(.96);transition:transform .35s;
+  max-height:92vh;overflow-y:auto;
+  box-shadow:0 30px 80px rgba(0,0,0,.35);
+}
+.modal-overlay.open .modal{transform:translateY(0) scale(1)}
+.modal-close{
+  position:absolute;top:18px;right:18px;width:40px;height:40px;
+  border-radius:50%;border:none;cursor:pointer;
+  background:var(--cream-deep);color:var(--brown);font-size:20px;line-height:1;
+  transition:background .25s,transform .25s;
+}
+.modal-close:hover{background:var(--terra-soft);transform:rotate(90deg)}
+.modal h3{font-size:28px;font-weight:900;color:var(--brown-deep);margin-bottom:8px}
+.modal .modal-sub{font-size:16px;color:var(--brown-soft);margin-bottom:28px}
+.form-row{margin-bottom:18px}
+.form-row label{display:block;font-weight:700;font-size:14.5px;color:var(--brown);margin-bottom:7px}
+.form-row input,.form-row select,.form-row textarea{
+  width:100%;padding:14px 16px;border-radius:14px;
+  border:1.5px solid var(--line);background:#fff;
+  font-family:'PT Sans',sans-serif;font-size:16px;color:var(--brown-deep);
+  transition:border-color .25s,box-shadow .25s;
+}
+.form-row textarea{resize:vertical;min-height:90px}
+.form-row input:focus,.form-row select:focus,.form-row textarea:focus{
+  outline:none;border-color:var(--terra);box-shadow:0 0 0 4px rgba(196,98,45,.14);
+}
+.form-row input.err,.form-row select.err{border-color:#C0392B;box-shadow:0 0 0 4px rgba(192,57,43,.12)}
+.form-row .err-msg{display:none;color:#C0392B;font-size:13px;margin-top:5px}
+.form-row input.err~.err-msg,.form-row select.err~.err-msg{display:block}
+.form-row .hint-msg{display:none;color:var(--terra-dark);font-size:12.5px;margin-top:5px}
+.form-row .hint-msg.show{display:block}
+.form-checkbox{display:flex;gap:10px;align-items:flex-start;font-size:13.5px;color:var(--brown-soft);margin-bottom:22px}
+.form-checkbox input{width:auto;margin-top:3px;accent-color:var(--terra)}
+.modal .btn{width:100%;justify-content:center}
+.modal-success{
+  display:none;text-align:center;padding:30px 0 10px;
+}
+.modal-success.show{display:block}
+.modal-success .check{
+  width:78px;height:78px;border-radius:50%;margin:0 auto 22px;
+  background:var(--terra);display:flex;align-items:center;justify-content:center;
+}
+.modal-success .check svg{width:38px;height:38px}
+.modal-success h3{margin-bottom:10px}
+.modal-success p{color:var(--brown-soft);font-size:16px}
+.form-note{font-size:12.5px;color:var(--brown-soft);text-align:center;margin-top:16px}
+
+/* ---------- Адаптив ---------- */
+@media(max-width:960px){
+  nav{display:none}
+  .burger{display:flex}
+  .sound-toggle{margin-left:auto}
+  .header-cta{margin-left:0}
+  .hero-bg{object-position:70% center}
+  .about-grid{grid-template-columns:1fr;gap:44px}
+  .cards{grid-template-columns:1fr}
+  .showcase-grid{grid-template-columns:1fr 1fr}
+  .coffee-grid{grid-template-columns:1fr 1fr}
+  .review-grid{grid-template-columns:1fr}
+  .showcase-grid{grid-template-columns:repeat(2,1fr)}
+  .coffee-grid{grid-template-columns:repeat(3,1fr)}
+  .about-quote{left:14px}
+  .section{padding:64px 0}
+}
+@media(max-width:640px){
+  .hero-content{padding:46px 0}
+  .hero-actions .btn{width:100%;justify-content:center}
+  .gallery-grid{grid-template-columns:repeat(2,1fr)}
+  .cta-banner{flex-direction:column;text-align:center;padding:50px 30px}
+  .about-stats{grid-template-columns:repeat(3,1fr);gap:10px}
+  .gallery-grid{grid-template-columns:1fr}
+  .gallery-item{aspect-ratio:4/3}
+  .stat b{font-size:26px}
+  .modal{padding:36px 24px 30px}
+  .header-cta{padding:11px 20px;font-size:15px}
+  .mobile-nav{top:auto}
+}
+</style>
+</head>
+<body>
+
+<!-- ===================== ШАПКА ===================== -->
+<header>
+  <div class="container header-inner">
+    <a href="#" class="logo" aria-label="Тесто и Точка — на главную">
+      <!-- Логотип: буханка с тремя надрезами, три «искры» и дуга -->
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Логотип Тесто и Точка">
+        <!-- рамка -->
+        <rect x="4" y="4" width="92" height="92" rx="22" fill="#5C3A21"/>
+        <rect x="9" y="9" width="82" height="82" rx="18" fill="#FAF3E7"/>
+        <!-- три искры (симметрично) -->
+        <g stroke="#C4622D" stroke-width="5" stroke-linecap="round">
+          <line x1="35" y1="21" x2="40" y2="26"/>
+          <line x1="50" y1="18" x2="50" y2="25"/>
+          <line x1="65" y1="21" x2="60" y2="26"/>
+        </g>
+        <!-- буханка: симметричный купол из трёх дуг -->
+        <path d="M25 54
+                 A9.5 9.5 0 0 1 38 38
+                 A9.5 9.5 0 0 1 62 38
+                 A9.5 9.5 0 0 1 75 54
+                 Z"
+              fill="#D97E3F"/>
+        <!-- надрезы (параллельные, по центру буханки) -->
+        <g stroke="#FAF3E7" stroke-width="4.5" stroke-linecap="round">
+          <line x1="39" y1="44" x2="45" y2="50"/>
+          <line x1="47" y1="40" x2="53" y2="46"/>
+          <line x1="55" y1="44" x2="61" y2="50"/>
+        </g>
+        <!-- дуга-улыбка -->
+        <path d="M28 62 Q50 72 72 62" stroke="#C4622D" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span class="brand-name">Тесто &amp; Точка</span>
+    </a>
+    <nav aria-label="Основная навигация">
+      <ul>
+        <li><a href="#about">О нас</a></li>
+        <li><a href="#services">Что мы печём</a></li>
+        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#contacts">Контакты</a></li>
+      </ul>
+    </nav>
+    <button class="btn btn-primary header-cta" data-open-modal>Оставить заявку</button>
+    <button class="sound-toggle" id="sound-toggle" aria-label="Включить или отключить звуки" title="Звуки вкл/выкл">
+      <svg class="icon-on" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18 6a8.5 8.5 0 0 1 0 12"/></svg>
+      <svg class="icon-off" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><line x1="22" y1="9" x2="16" y2="15"/><line x1="16" y1="9" x2="22" y2="15"/></svg>
+    </button>
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Мобильная навигация">
+  <div class="container">
+    <ul>
+      <li><a href="#about">О нас</a></li>
+      <li><a href="#services">Что мы печём</a></li>
+      <li><a href="#reviews">Отзывы</a></li>
+      <li><a href="#contacts">Контакты</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ===================== ГЛАВНЫЙ ЭКРАН ===================== -->
+<section class="hero">
+  <img class="hero-bg" src="images/hero-bakery.png" alt="Круассан, каравай хлеба и чашка кофе на деревянном столе в солнечной пекарне" fetchpriority="high">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-kicker">✦ Пекарня-кофейня</span>
+      <h1>Хлеб, в который<br>вложена <em>душа</em></h1>
+      <ul class="hero-benefits">
+        <li><span class="dot">✓</span>Хлеб на живой закваске — 24 часа терпения</li>
+        <li><span class="dot">✓</span>Круассаны из 81 слоя французского масла</li>
+        <li><span class="dot">✓</span>Зерно с семейных мельниц, без ускорителей</li>
+        <li><span class="dot">✓</span>Кофе обжариваем сами — к каждому хлебу свой</li>
+      </ul>
+      <div class="hero-actions">
+        <button class="btn btn-primary" data-open-modal>Оставить заявку</button>
+        <a href="#about" class="btn btn-ghost">Узнать о нас</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== О КОМПАНИИ ===================== -->
+<section class="section about" id="about">
+  <div class="container about-grid">
+    <div>
+      <span class="about-badge">Наша история</span>
+      <h2>Мы печём так, как учили бабушки — только с точностью до грамма</h2>
+      <p><strong>«Тесто &amp; Точка»</strong> — это семейная пекарня, где всё началось с одной дежи теста и упрямого желания печь честно. Мы не гонимся за модой на «быстрый хлеб»: наша закваска живёт с 2019 года, и каждая буханка проводит в расстойке целую ночь.</p>
+      <p>Мы верим: хлеб не терпит суеты. Поэтому в нашем цеху нет ускорителей, улучшителей и «восстановленного» теста — только мука, вода, соль, время и руки пекарей, которые знают каждую дежу по имени.</p>
+      <p>А точка в нашем названии — это точка в конце идеального дня: тёплый хлеб, чашка кофе и пара минут тишины.</p>
+      <div class="about-stats">
+        <div class="stat"><b>7</b><span>лет у печи</span></div>
+        <div class="stat"><b>18</b><span>сортов хлеба</span></div>
+        <div class="stat"><b>100%</b><span>натурально</span></div>
+      </div>
+    </div>
+    <div class="about-media">
+      <img src="images/hero-bakery.png" alt="Каравай на льняной ткани с чашкой кофе и цветами в пекарне Тесто и Точка" loading="lazy">
+      <div class="about-quote">
+        «Хорошее тесто чувствует руки. Рецепт мы знаем наизусть, но каждый раз печём так, будто впервые.»
+        <b>— Марина, главный пекарь</b>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== УСЛУГИ / ПРЕИМУЩЕСТВА ===================== -->
+<section class="section services" id="services">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Что мы печём</span>
+      <h2>Три причины зайти к нам</h2>
+      <p>Каждая позиция в нашей витрине проходит путь от пробы рецепта до идеальной корочки.</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <span class="num">01</span>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4622D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11c0-2.5 3.6-4.5 8-4.5s8 2 8 4.5c0 1-.6 1.9-1.5 2.5V17a2 2 0 0 1-2 2h-9a2 2 0 0 1-2-2v-3.5C4.6 12.9 4 12 4 11Z"/><path d="M9 9.5v2M13 9v2.5M17 9.5v2"/></svg>
+        </div>
+        <h3>Хлеб на закваске</h3>
+        <p>Караваи и батоны на живой закваске: суточный цикл ферментации, хрустящая корочка и аромат, который слышно с улицы. Без дрожжей-ускорителей.</p>
+      </article>
+      <article class="card">
+        <span class="num">02</span>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4622D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8c0-1.7 3.1-3 7-3s7 1.3 7 3-3.1 3-7 3-7-1.3-7-3Z"/><path d="M5 8v8c0 1.7 3.1 3 7 3s7-1.3 7-3V8"/><path d="M12 11v5"/></svg>
+        </div>
+        <h3>Круассаны и выпечка</h3>
+        <p>Слоёное тесто на французском масле 82,5%, круассаны, синнабоны и сезонные пироги. Слои — тонкие, как страницы хорошей книги.</p>
+      </article>
+      <article class="card">
+        <span class="num">03</span>
+        <div class="icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="#C4622D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v7a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v2M10 2v2M14 2v2"/></svg>
+        </div>
+        <h3>Кофе и десерты</h3>
+        <p>Зерно собственной обжарки, латте на фермерском молоке и десерты в пару к каждому сорту хлеба. Заходите на утренний капучино — часто наливаем второй чашку.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ВИТРИНА АССОРТИМЕНТА ===================== -->
+<section class="section showcase" id="showcase">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Витрина</span>
+      <h2>Сегодня на прилавке</h2>
+      <p>Утренний ассортимент — испечён до открытия, к обеду обычно уже разлетается.</p>
+    </div>
+    <div class="showcase-grid">
+      <article class="product">
+        <div class="product-img"><img src="images/product-baguette.jpg" alt="Золотистый багет с хрустящей корочкой и косыми надрезами на льняной салфетке" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Багет «Классик»</h3>
+          <p>Хрустящая корочка, воздушный мякиш. К супу, сыру и просто так.</p>
+          <div class="product-meta"><span class="product-price">120 ₽</span><span class="product-tag">свежий</span></div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-img"><img src="images/product-braid.jpg" alt="Румяная плетёнка из слоёного теста с маком на пергаменте" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Плетёнка с маком</h3>
+          <p>Сдобное тесто на сливочном масле, двойное плетение и щедрый мак.</p>
+          <div class="product-meta"><span class="product-price">180 ₽</span><span class="product-tag">хит</span></div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-img"><img src="images/product-cinnamon.jpg" alt="Свежая булочка с корицей и сливочной глазурью на керамической тарелке" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Синнабон</h3>
+          <p>Корица, патока и сливочная глазурь, которая тает ещё тёплой.</p>
+          <div class="product-meta"><span class="product-price">240 ₽</span><span class="product-tag">к кофе</span></div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-img"><img src="images/product-vatrushka.jpg" alt="Домашняя ватрушка с нежной творожной начинкой и румяным бортиком" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Ватрушка с творогом</h3>
+          <p>Фермерский творог, ваниль и румяный бортик — как у бабушки в деревне.</p>
+          <div class="product-meta"><span class="product-price">160 ₽</span><span class="product-tag">домашняя</span></div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-img"><img src="images/product-rye.jpg" alt="Ржаная буханка на закваске с выразительными надрезами на деревянной доске" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Ржаной «Деревенский»</h3>
+          <p>Плотный, ароматный, с лёгкой кислинкой закваски. К борщу — идеально.</p>
+          <div class="product-meta"><span class="product-price">210 ₽</span><span class="product-tag">на закваске</span></div>
+        </div>
+      </article>
+      <article class="product">
+        <div class="product-img"><img src="images/product-tart.jpg" alt="Золотистая тарталетка с заварным кремом и свежими сезонными ягодами" loading="lazy"></div>
+        <div class="product-body">
+          <h3>Ягодная тарталетка</h3>
+          <p>Песочная основа, заварной крем и сезонные ягоды. Субботний бестселлер.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== МЕНЮ КОФЕ ===================== -->
+<section class="section coffee-menu" id="coffee">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Кофейная карта</span>
+      <h2>Наш кофе</h2>
+      <p>Зерно собственной обжарки, фермерское молоко — любой напиток за 135 ₽.</p>
+    </div>
+    <div class="coffee-grid">
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_01.png" alt="Молочный шоколад в кремовой кружке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Молочный шоколад</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_02.png" alt="Эспрессо с золотистой крема в маленькой чашке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Экспрессо</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_03.png" alt="Американо — чёрный кофе в терракотовой кружке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Американо</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_04.png" alt="Капучино раф с молочной пенкой и какао" loading="lazy"></div>
+        <div class="coffee-body"><h3>Капучино раф</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_05.png" alt="Горячий шоколад со взбитыми сливками" loading="lazy"></div>
+        <div class="coffee-body"><h3>Горячий шоколад</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_06.png" alt="Мокачино со слоями в стеклянной кружке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Мокачино</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_07.png" alt="Раф с сердечком на молочной пенке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Раф</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_08.png" alt="Флэт уайт в гладкой белой чашке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Флет уайт</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_09.png" alt="Капучино с латте-артом на блюдце" loading="lazy"></div>
+        <div class="coffee-body"><h3>Капучино</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_10.png" alt="Кофе с молоком в айвори кружке" loading="lazy"></div>
+        <div class="coffee-body"><h3>Кофе с молоком</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+      <article class="coffee-item">
+        <div class="coffee-img"><img src="images/coffee_11.png" alt="Латте со слоями в стеклянном стакане" loading="lazy"></div>
+        <div class="coffee-body"><h3>Латте</h3><span class="coffee-price">135 ₽</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ОТЗЫВЫ / КЕЙСЫ ===================== -->
+<section class="section reviews" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <span class="tag">Отзывы и кейсы</span>
+      <h2>Что говорят гости и партнёры</h2>
+      <p>Более 40 000 гостей и десяток постоянных партнёров за семь лет работы.</p>
+    </div>
+    <div class="review-grid">
+      <article class="review">
+        <span class="review-mark">“</span>
+        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <p>Пришла за хлебом — осталась на кофе. Багет на закваске хрустит так, как не хрустел ни один багет в моей жизни. Теперь по субботам вся семья ждёт «свой» каравай.</p>
+        <div class="review-author">
+          <div class="avatar">ЕК</div>
+          <div><b>Екатерина К.</b><span>постоянный гость, 3 года</span></div>
+        </div>
+      </article>
+      <article class="review">
+        <span class="review-mark">“</span>
+        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <p>Кейс: кофейня «Тёплый угол» заказывает у нас круассаны уже полтора года. Сначала — 60 штук в выходные, теперь — 300 ежедневно. Возвратов нет, брака нет, гости кофейни спрашивают, откуда выпечка.</p>
+        <div class="review-author">
+          <div class="avatar">АП</div>
+          <div><b>Артём П.</b><span>владелец кофейни «Тёплый угол»</span></div>
+        </div>
+      </article>
+      <article class="review">
+        <span class="review-mark">“</span>
+        <div class="stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <p>Кейс: оформили через заявку свадебный пирог и хлебную корзину на 120 гостей. Команда всё организовала за десять дней: дегустация, эскизы, доставка к сроку с точностью до минуты. Гости разбрали корзину за первый час.</p>
+        <div class="review-author">
+          <div class="avatar">МС</div>
+          <div><b>Мария и Сергей</b><span>заказ на свадьбу, июнь 2026</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA + ФУТЕР ===================== -->
+<section class="section cta" id="contacts">
+  <div class="container">
+    <div class="cta-banner">
+      <div class="cta-text">
+        <h2>Соберём для вас идеальный хлебный заказ</h2>
+        <p>Праздничные пироги, хлебные корзины, выпечка для кофейни или офиса — расскажите о задаче, предложим решение и рассчитаем стоимость в день обращения.</p>
+      </div>
+      <button class="btn" data-open-modal>Оставить заявку</button>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Знак Тесто и Точка">
+        <rect x="4" y="4" width="92" height="92" rx="22" fill="#5C3A21"/>
+        <rect x="9" y="9" width="82" height="82" rx="18" fill="#FAF3E7"/>
+        <g stroke="#C4622D" stroke-width="5" stroke-linecap="round">
+          <line x1="35" y1="21" x2="40" y2="26"/>
+          <line x1="50" y1="18" x2="50" y2="25"/>
+          <line x1="65" y1="21" x2="60" y2="26"/>
+        </g>
+        <path d="M25 54 A9.5 9.5 0 0 1 38 38 A9.5 9.5 0 0 1 62 38 A9.5 9.5 0 0 1 75 54 Z" fill="#D97E3F"/>
+        <g stroke="#FAF3E7" stroke-width="4.5" stroke-linecap="round">
+          <line x1="39" y1="44" x2="45" y2="50"/>
+          <line x1="47" y1="40" x2="53" y2="46"/>
+          <line x1="55" y1="44" x2="61" y2="50"/>
+        </g>
+        <path d="M28 62 Q50 72 72 62" stroke="#C4622D" stroke-width="5.5" stroke-linecap="round" fill="none"/>
+      </svg>
+      <span>Тесто &amp; Точка</span>
+    </div>
+    <p>© 2019–2026 Пекарня «Тесто &amp; Точка». Печём с душой — и с точностью до грамма.</p>
+  </div>
+</footer>
+
+<!-- ===================== МОДАЛЬНОЕ ОКНО ===================== -->
+<div class="modal-overlay" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal">
+    <button class="modal-close" data-close-modal aria-label="Закрыть окно">✕</button>
+
+    <form id="order-form" novalidate>
+      <h3 id="modal-title">Заявка в «Тесто &amp; Точка»</h3>
+      <p class="modal-sub">Заполните форму — вернёмся с предложением в течение рабочего дня.</p>
+
+      <div class="form-row">
+        <label for="f-name">Как к вам обращаться *</label>
+        <input type="text" id="f-name" name="name" placeholder="Например, Анна" required>
+        <span class="err-msg">Пожалуйста, укажите имя</span>
+      </div>
+
+      <div class="form-row">
+        <label for="f-contact">Телефон или e-mail *</label>
+        <input type="text" id="f-contact" name="contact" placeholder="+7 (___) ___-__-__ или почта" autocomplete="tel" required>
+        <span class="err-msg" id="contact-err">Оставьте телефон или почту, чтобы мы могли ответить</span>
+        <span class="hint-msg" id="contact-hint"></span>
+      </div>
+
+      <div class="form-row">
+        <label for="f-topic">Что вас интересует</label>
+        <select id="f-topic" name="topic">
+          <option value="bread">Хлеб и выпечка в наличии</option>
+          <option value="order">Заказ на дату (пирог, торт, корзина)</option>
+          <option value="b2b">Поставки для кофейни / офиса</option>
+          <option value="other">Другое</option>
+        </select>
+      </div>
+
+      <div class="form-row">
+        <label for="f-comment">Комментарий</label>
+        <textarea id="f-comment" name="comment" placeholder="Пара слов о задаче: объём, дата, пожелания…"></textarea>
+      </div>
+
+      <label class="form-checkbox">
+        <input type="checkbox" id="f-agree" checked required>
+        <span>Соглашаюсь на обработку персональных данных. Контакты используем только для ответа на заявку.</span>
+      </label>
+
+      <button type="submit" class="btn btn-primary">Отправить заявку</button>
+      <p class="form-note">Форма никуда не «звонит сама» — просто оставьте данные, дальше всё сделаем мы.</p>
+    </form>
+
+    <div class="modal-success" id="modal-success">
+      <div class="check">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#FAF3E7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 7"/></svg>
+      </div>
+      <h3>Спасибо! Заявка принята</h3>
+      <p>Мы уже месим ответ для вас. Вернёмся с предложением в течение рабочего дня.</p>
+      <br>
+      <button class="btn btn-primary" data-close-modal>Отлично</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* ================= Звуковой движок (Web Audio API) ================= */
+  var soundOn = true;
+  var actx = null;
+  var successAudio = new Audio('audio/the-sound-of-disappearing-short.mp3');
+  successAudio.volume = 0.9;
+  successAudio.preload = 'auto';
+
+  var clickAudio = new Audio('audio/click-crush.mp3');
+  clickAudio.volume = 0.6;
+
+  /* ================= Фоновая музыка (зацикленная) ================= */
+  var bgAudio = new Audio('audio/morning-feast_93960.mp3');
+  bgAudio.loop = true;                 /* перезапуск по окончании */
+  bgAudio.volume = 0.12;               /* тише эффектов */
+
+  /* Браузеры запрещают автозапуск звука: стартуем при первом взаимодействии */
+  function startBgMusic(){
+    if (!soundOn) return;
+    bgAudio.play().catch(function(){});
+    document.removeEventListener('click', startBgMusic);
+    document.removeEventListener('keydown', startBgMusic);
+    document.removeEventListener('touchstart', startBgMusic);
+  }
+  document.addEventListener('click', startBgMusic);
+  document.addEventListener('keydown', startBgMusic);
+  document.addEventListener('touchstart', startBgMusic);
+
+  function ctx(){
+    if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
+    if (actx.state === 'suspended') actx.resume();
+    return actx;
+  }
+
+  function tone(freq, start, dur, type, vol, attack){
+    var o = ctx().createOscillator();
+    var g = ctx().createGain();
+    var t = ctx().currentTime + start;
+    o.type = type || 'sine';
+    o.frequency.value = freq;
+    var a = attack || 0.035;
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(vol || 0.1, t + a);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+    o.connect(g); g.connect(ctx().destination);
+    o.start(t);
+    o.stop(t + dur + 0.05);
+  }
+
+  /* — звук клика (mp3): кнопки и интерактивные элементы — */
+  function playClick(){
+    if (!soundOn) return;
+    clickAudio.currentTime = 0;
+    clickAudio.play().catch(function(){});
+  }
+
+  /* — тёплая переливка (две ноты, квинта): открытие окна/меню — */
+  function playCrunch(){
+    playClick();
+  }
+
+  /* — звук при успешной отправке заявки (mp3) — */
+  function playBell(){
+    if (!soundOn) return;
+    successAudio.currentTime = 0;
+    successAudio.play().catch(function(){});
+  }
+
+  /* ================= Модальное окно ================= */
+  var modal      = document.getElementById('modal');
+  var form       = document.getElementById('order-form');
+  var success    = document.getElementById('modal-success');
+  var lastFocus  = null;
+
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('open');
+    document.body.style.overflow = 'hidden';
+    form.style.display = '';
+    success.classList.remove('show');
+    playCrunch();
+    setTimeout(function(){ document.getElementById('f-name').focus(); }, 350);
+  }
+  function closeModal(){
+    modal.classList.remove('open');
+    document.body.style.overflow = '';
+    playClick();
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('[data-open-modal]').forEach(function(btn){
+    btn.addEventListener('click', openModal);
+  });
+  document.querySelectorAll('[data-close-modal]').forEach(function(btn){
+    btn.addEventListener('click', closeModal);
+  });
+  modal.addEventListener('click', function(e){
+    if (e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+  });
+
+  /* ================= Маска телефона ================= */
+  var contactInput = document.getElementById('f-contact');
+  var contactHint  = document.getElementById('contact-hint');
+  var contactErr   = document.getElementById('contact-err');
+
+  function showHint(text){
+    contactHint.textContent = text;
+    contactHint.classList.add('show');
+  }
+  function hideHint(){ contactHint.classList.remove('show'); }
+
+  /* — определение режима: телефон или почта —
+     Если в значении есть @ — это точно e-mail (даже если начинается с цифр,
+     например 9051111111@bk.ru). Иначе, если начинается с цифры или + — телефон. */
+  function inputMode(v){
+    if (v === '') return 'empty';
+    if (v.indexOf('@') !== -1) return 'email';
+    if (/^[\d+]/.test(v)) return 'phone';
+    /* короткие фрагменты маски без букв и @ — тоже телефон */
+    if (/^[\s()+\d-]*$/.test(v) && v.length <= 3) return 'phone';
+    return 'email';
+  }
+
+  /* Отслеживаем удаление (Backspace/Delete) */
+  var deleting = false;
+  contactInput.addEventListener('keydown', function(e){
+    if (e.key === 'Backspace' || e.key === 'Delete') deleting = true;
+  });
+  contactInput.addEventListener('keyup', function(e){
+    if (e.key === 'Backspace' || e.key === 'Delete') deleting = false;
+  });
+
+  contactInput.addEventListener('input', function(){
+    var v = contactInput.value;
+    var mode = inputMode(v);
+    contactInput.classList.remove('err');
+
+    /* Пользователь печатает e-mail цифрами (905...@bk.ru):
+       как только появился @ — восстанавливаем исходный ввод без маски */
+    if (mode === 'email' && v.indexOf('@') !== -1){
+      /* если маска успела поработать (есть +, скобки или дефисы) — убираем её следы */
+      if (/^[\s()+\d-]*@/.test(v)){
+        var digits = v.slice(0, v.indexOf('@')).replace(/\D/g, '');
+        var suffix = v.slice(v.indexOf('@'));
+        contactInput.value = digits + suffix;
+        v = contactInput.value;
+      }
+    }
+
+    /* ===== ТЕЛЕФОН: маска +7 (___) ___-__-__ ===== */
+    if (mode === 'phone'){
+      var d = v.replace(/\D/g, '');
+
+      /* Стираем назад и цифр после 7 не осталось — очищаем поле целиком,
+         чтобы можно было начать ввод e-mail */
+      if (deleting && d.length <= 1){
+        contactInput.value = '';
+        showHint('Поле очищено. Вводите номер цифрами — или начните с буквы для e-mail');
+        return;
+      }
+      /* Защита: "+7" без цифр при потере маски тоже очищаем */
+      if (v.replace(/[\s()+-]/g, '') === '' || v.replace(/[\s()+-]/g, '') === '7'){
+        contactInput.value = '';
+        return;
+      }
+
+      if (d.charAt(0) === '8') d = '7' + d.slice(1);
+      if (d.charAt(0) !== '7') d = '7' + d;
+      d = d.slice(0, 11);
+
+      var out = '+7';
+      if (d.length > 1) out += ' (' + d.slice(1, 4);
+      if (d.length >= 5) out += ') ' + d.slice(4, 7);
+      if (d.length >= 8) out += '-' + d.slice(7, 9);
+      if (d.length >= 10) out += '-' + d.slice(9, 11);
+      contactInput.value = out;
+
+      var digits = d.length - 1; /* сколько введено после 7 */
+      if (digits < 3)      showHint('Ещё ' + (3 - digits) + ' цифры до скобки');
+      else if (digits < 10) showHint('Осталось ввести ' + (10 - digits) + ' цифр');
+      else                  showHint('✓ Номер выглядит отлично');
+    }
+    /* ===== E-MAIL: живой шаблон ===== */
+    else if (mode === 'email'){
+      var t = v.trim();
+      if (t.indexOf('@') === -1){
+        showHint('Формат: имя@domen.ru — после имени добавьте @');
+      } else if (t.indexOf('@') === t.lastIndexOf('@')){
+        var domain = t.slice(t.indexOf('@') + 1);
+        if (domain === '')            showHint('Теперь введите домен: имя@domen.ru');
+        else if (domain.indexOf('.') === -1) showHint('Добавьте точку в домене: ' + domain + '.ru');
+        else if (isEmail(t))          showHint('✓ E-mail выглядит отлично');
+        else                          showHint('Проверьте адрес: имя@domen.ru');
+      } else {
+        showHint('В адресе должен быть только один знак @');
+      }
+    }
+    else { hideHint(); }
+  });
+
+  contactInput.addEventListener('focus', function(){
+    if (contactInput.value === ''){
+      contactInput.value = '+7 (';
+      showHint('Вводите номер — маска подставится сама. Или начните с буквы для e-mail');
+      setTimeout(function(){
+        contactInput.setSelectionRange(contactInput.value.length, contactInput.value.length);
+      }, 0);
+    }
+  });
+
+  contactInput.addEventListener('blur', function(){
+    hideHint();
+    if (contactInput.value.replace(/\D/g, '').length < 2) contactInput.value = '';
+  });
+
+  /* ================= Валидация ================= */
+  function isPhone(v){ return v.replace(/\D/g, '').length === 11; }
+  function isEmail(v){ return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()); }
+  function isContactValid(v){
+    var trimmed = v.trim();
+    if (trimmed === '') return false;
+    /* Есть @ — это e-mail, даже если начинается с цифр (9051111111@bk.ru) */
+    if (trimmed.indexOf('@') !== -1) return isEmail(trimmed);
+    /* Нет @ и начинается с цифры/плюса — телефон */
+    if (/^[\d+]/.test(trimmed)) return isPhone(trimmed);
+    /* Начинается с буквы, но без @ — некорректный e-mail */
+    return false;
+  }
+
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var valid = true;
+
+    var nameEl = document.getElementById('f-name');
+    var nameOk = nameEl.value.trim().length >= 2;
+    nameEl.classList.toggle('err', !nameOk);
+    if (!nameOk) valid = false;
+
+    var contactOk = isContactValid(contactInput.value);
+    contactInput.classList.toggle('err', !contactOk);
+    if (!contactOk){
+      var v = contactInput.value.trim();
+      if (v === '')                    contactErr.textContent = 'Оставьте телефон или почту, чтобы мы могли ответить';
+      else if (v.indexOf('@') !== -1)  contactErr.textContent = 'Похоже на e-mail с опечаткой. Формат: имя@domen.ru';
+      else if (/^[\d+]/.test(v))       contactErr.textContent = 'Номер неполный — нужно 11 цифр: +7 (___) ___-__-__';
+      else                             contactErr.textContent = 'Добавьте @ и домен — получится e-mail, или введите номер телефона';
+      valid = false;
+    } else {
+      contactErr.textContent = 'Оставьте телефон или почту, чтобы мы могли ответить';
+    }
+
+    var agree = document.getElementById('f-agree');
+    if (!agree.checked) valid = false;
+
+    if (!valid){ playClick(); return; }
+
+    form.style.display = 'none';
+    success.classList.add('show');
+    playBell();
+  });
+
+  /* ================= Кнопка звука ================= */
+  var soundBtn = document.getElementById('sound-toggle');
+  soundBtn.addEventListener('click', function(){
+    soundOn = !soundOn;
+    soundBtn.classList.toggle('off', !soundOn);
+    soundBtn.setAttribute('aria-label', soundOn ? 'Отключить звуки' : 'Включить звуки');
+    if (soundOn){
+      playClick();
+      bgAudio.play().catch(function(){});   /* продолжить музыку */
+    } else {
+      bgAudio.pause();                       /* остановить музыку */
+    }
+  });
+
+  /* ================= Звуки на элементах страницы ================= */
+  document.querySelectorAll('.btn').forEach(function(b){
+    if (b.hasAttribute('data-open-modal') || b.hasAttribute('data-close-modal') || b.type === 'submit') return;
+    if (b.classList.contains('btn-ghost') && b.getAttribute('href') === '#about') return; /* «Узнать о нас» — без звука */
+    b.addEventListener('click', playCrunch);
+  });
+  document.querySelectorAll('.card, .review').forEach(function(el){
+    el.addEventListener('mouseenter', playClick);
+  });
+  document.querySelectorAll('nav a').forEach(function(a){
+    a.addEventListener('click', playClick);
+  });
+
+  /* ================= Бургер-меню ================= */
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobile-nav');
+  burger.addEventListener('click', function(){
+    var open = burger.classList.toggle('open');
+    mobileNav.classList.toggle('show', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (open) playCrunch(); else playClick();
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      burger.classList.remove('open');
+      mobileNav.classList.remove('show');
+      burger.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+</script>
+</body>
+</html>

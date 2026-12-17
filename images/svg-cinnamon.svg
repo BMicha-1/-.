@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Синнабон с глазурью">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L22 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- стол -->
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="120" y1="220" x2="120" y2="300"/><line x1="250" y1="220" x2="250" y2="300"/>
+  </g>
+  <!-- тарелка -->
+  <ellipse cx="200" cy="206" rx="106" ry="26" fill="#FAF3E7"/>
+  <ellipse cx="200" cy="202" rx="88" ry="20" fill="#EFE0C8"/>
+  <ellipse cx="200" cy="200" rx="106" ry="26" fill="none" stroke="#E3D3BC" stroke-width="3"/>
+  <ellipse cx="200" cy="204" rx="100" ry="12" fill="#3E2716" opacity=".12"/>
+  <!-- синнабон: спиральная булочка -->
+  <g>
+    <!-- основание -->
+    <ellipse cx="200" cy="186" rx="84" ry="34" fill="#B0713D"/>
+    <ellipse cx="200" cy="180" rx="84" ry="34" fill="#C08650"/>
+    <!-- спираль -->
+    <g fill="none" stroke="#8A5228" stroke-width="8" stroke-linecap="round" opacity=".85">
+      <path d="M200 148 a30 30 0 0 1 30 30 a30 30 0 0 1 -30 30 a20 20 0 0 1 -20 -20 a12 12 0 0 1 12 -12"/>
+    </g>
+    <!-- слои теста -->
+    <g fill="none" stroke="#9A6236" stroke-width="5" stroke-linecap="round" opacity=".7">
+      <path d="M124 176 Q160 156 196 170"/>
+      <path d="M204 168 Q240 154 276 174"/>
+      <path d="M140 190 Q170 178 200 188"/>
+    </g>
+    <!-- корица просвечивает -->
+    <g fill="#6E4426" opacity=".6">
+      <ellipse cx="146" cy="178" rx="12" ry="5" transform="rotate(-8 146 178)"/>
+      <ellipse cx="252" cy="176" rx="12" ry="5" transform="rotate(8 252 176)"/>
+      <ellipse cx="200" cy="158" rx="14" ry="5" transform="rotate(-3 200 158)"/>
+    </g>
+    <!-- глазурь сверху -->
+    <g fill="#FAF3E7" opacity=".95">
+      <path d="M200 146 Q214 146 222 156 Q228 164 218 168 Q206 172 196 164 Q190 156 200 146"/>
+      <path d="M150 176 Q162 168 174 174 Q180 180 170 184 Q158 186 152 180 Q148 178 150 176"/>
+      <path d="M232 178 Q244 170 254 178 Q258 184 248 188 Q238 190 234 184 Q230 181 232 178"/>
+    </g>
+    <!-- капли глазури -->
+    <ellipse cx="184" cy="186" rx="5" ry="3" fill="#FAF3E7"/>
+    <ellipse cx="214" cy="190" rx="4" ry="2.5" fill="#FAF3E7"/>
+  </g>
+  <!-- палочка корицы -->
+  <g stroke="#8A5228" stroke-width="4" stroke-linecap="round">
+    <line x1="318" y1="196" x2="342" y2="176"/>
+  </g>
+  <!-- крошки корицы -->
+  <g fill="#8A5228">
+    <circle cx="140" cy="226" r="2.5"/><circle cx="158" cy="230" r="2"/><circle cx="252" cy="224" r="2.5"/><circle cx="270" cy="228" r="2"/>
+  </g>
+</svg>

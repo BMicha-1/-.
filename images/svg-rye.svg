@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Ржаной хлеб на доске">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L22 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- стол -->
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="120" y1="220" x2="120" y2="300"/><line x1="250" y1="220" x2="250" y2="300"/>
+  </g>
+  <!-- разделочная доска -->
+  <ellipse cx="200" cy="200" rx="118" ry="40" fill="#9A6236"/>
+  <ellipse cx="200" cy="197" rx="112" ry="37" fill="#B0713D"/>
+  <g fill="#8A5228" opacity=".4">
+    <path d="M100 190 Q140 178 180 188 L176 194 Q140 186 104 196 Z"/>
+    <path d="M240 180 Q280 176 300 190 L296 196 Q278 184 244 188 Z"/>
+  </g>
+  <ellipse cx="200" cy="196" rx="118" ry="40" fill="none" stroke="#7A4E30" stroke-width="4"/>
+  <!-- ржаной хлеб -->
+  <path d="M118 196 C118 142 152 114 200 114 C248 114 282 142 282 196 Z" fill="#6E4426"/>
+  <!-- верх чуть светлее -->
+  <path d="M138 180 C140 144 166 124 200 124 C234 124 260 144 262 180 Q232 168 200 168 Q168 168 138 180 Z" fill="#8A5228" opacity=".85"/>
+  <!-- характерные ржаные надрезы-ёлочкой -->
+  <g stroke="#3E2716" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M160 152 L172 164"/><path d="M172 164 L160 176"/>
+    <path d="M184 144 L196 156"/><path d="M196 156 L184 168"/>
+    <path d="M208 144 L220 156"/><path d="M220 156 L208 168"/>
+    <path d="M232 152 L244 164"/><path d="M244 164 L232 176"/>
+  </g>
+  <!-- мука на корке -->
+  <g fill="#FAF3E7" opacity=".6">
+    <ellipse cx="176" cy="138" rx="10" ry="5" transform="rotate(-8 176 138)"/>
+    <ellipse cx="222" cy="132" rx="12" ry="6" transform="rotate(6 222 132)"/>
+    <ellipse cx="200" cy="150" rx="8" ry="4"/>
+  </g>
+  <!-- семечки/кориандр -->
+  <g fill="#D89B60">
+    <ellipse cx="160" cy="186" rx="4" ry="6" transform="rotate(-15 160 186)"/>
+    <ellipse cx="240" cy="186" rx="4" ry="6" transform="rotate(15 240 186)"/>
+    <ellipse cx="200" cy="182" rx="4" ry="6"/>
+  </g>
+  <!-- тень -->
+  <ellipse cx="200" cy="200" rx="92" ry="10" fill="#3E2716" opacity=".2"/>
+  <!-- веточка розмарина -->
+  <g stroke="#7A8B4F" stroke-width="2.5" fill="none" stroke-linecap="round">
+    <path d="M310 210 Q330 196 352 190"/>
+  </g>
+  <g fill="#8A9B5C">
+    <ellipse cx="318" cy="204" rx="3" ry="7" transform="rotate(-30 318 204)"/>
+    <ellipse cx="328" cy="200" rx="3" ry="7" transform="rotate(-30 328 200)"/>
+    <ellipse cx="338" cy="196" rx="3" ry="7" transform="rotate(-30 338 196)"/>
+    <ellipse cx="348" cy="193" rx="3" ry="7" transform="rotate(-30 348 193)"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#4A3220">
+    <circle cx="140" cy="226" r="3"/><circle cx="162" cy="230" r="2.5"/><circle cx="256" cy="224" r="3"/>
+  </g>
+</svg>

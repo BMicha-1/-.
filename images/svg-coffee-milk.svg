@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Кофе с молоком в большой айвори кружке">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="222" rx="95" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- большая гладкая айвори кружка -->
+  <path d="M130 108 Q130 200 158 218 Q200 238 242 218 Q270 200 270 108 Z" fill="#FBF5E4"/>
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#FBF5E4" stroke-width="14" fill="none" stroke-linecap="round"/>
+  <path d="M270 128 Q298 126 294 158 Q290 186 264 190" stroke="#E3D3BC" stroke-width="4" fill="none" stroke-linecap="round" opacity=".5"/>
+  <!-- терракотовое дно -->
+  <path d="M136 192 Q146 214 168 224 Q200 236 232 224 Q254 214 264 192 Q262 206 242 218 Q200 238 158 218 Q138 206 136 192 Z" fill="#C4622D"/>
+  <!-- молочный кофе — ровная поверхность -->
+  <ellipse cx="200" cy="108" rx="70" ry="15" fill="#BC8449"/>
+  <ellipse cx="200" cy="106" rx="62" ry="12" fill="#D9B075"/>
+  <!-- лёгкий блик -->
+  <ellipse cx="176" cy="104" rx="14" ry="4" fill="#E8C894" opacity=".8"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M174 82 Q168 64 174 46"/>
+    <path d="M226 82 Q220 64 226 46"/>
+  </g>
+  <!-- молочница -->
+  <g>
+    <path d="M318 190 Q318 226 330 232 Q344 238 356 232 Q366 226 366 190 Z" fill="#FAF3E7"/>
+    <path d="M366 196 Q378 195 376 208 Q374 220 364 222" stroke="#FAF3E7" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <ellipse cx="342" cy="190" rx="24" ry="6" fill="#FBF5E4"/>
+    <path d="M336 182 Q342 178 348 182" stroke="#FAF3E7" stroke-width="5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

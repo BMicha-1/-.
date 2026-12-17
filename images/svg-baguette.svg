@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Багет с косыми надрезами">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L22 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- стол -->
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="120" y1="220" x2="120" y2="300"/><line x1="250" y1="220" x2="250" y2="300"/>
+  </g>
+  <!-- льняная салфетка -->
+  <path d="M70 218 Q100 208 160 210 L300 210 Q350 208 360 222 Q360 236 320 238 L110 240 Q70 240 70 218 Z" fill="#FAF3E7"/>
+  <g fill="#C4622D" opacity=".7">
+    <rect x="110" y="209" width="9" height="30" rx="4"/><rect x="200" y="208" width="9" height="31" rx="4"/><rect x="290" y="209" width="9" height="30" rx="4"/>
+  </g>
+  <ellipse cx="200" cy="218" rx="120" ry="10" fill="#3E2716" opacity=".16"/>
+  <!-- багет -->
+  <path d="M92 202 Q84 172 120 158 Q200 130 300 144 Q340 150 344 170 Q348 188 316 196 Q200 218 120 210 Q94 210 92 202 Z" fill="#C08650"/>
+  <path d="M92 202 Q84 172 120 158 Q200 130 300 144 Q340 150 344 170 L344 168 Q332 156 300 150 Q210 138 130 162 Q100 172 100 200 Z" fill="#D89B60" opacity=".7"/>
+  <!-- косые надрезы -->
+  <g stroke="#8A5228" stroke-width="5" stroke-linecap="round" opacity=".85">
+    <path d="M140 172 L158 156"/><path d="M180 164 L198 148"/><path d="M220 160 L238 144"/><path d="M260 158 L278 142"/><path d="M300 158 L316 146"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#9A6236">
+    <circle cx="130" cy="232" r="3"/><circle cx="152" cy="236" r="2.5"/><circle cx="258" cy="230" r="3"/><circle cx="280" cy="235" r="2"/>
+  </g>
+</svg>

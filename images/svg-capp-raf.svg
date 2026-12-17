@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Капучино раф с молочной пенкой и какао">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="220" rx="92" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- кремовая чашка -->
+  <path d="M132 112 Q132 200 160 218 Q200 236 240 218 Q268 200 268 112 Z" fill="#FAF3E7"/>
+  <path d="M268 132 Q294 130 290 160 Q286 186 262 190" stroke="#FAF3E7" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <!-- терракотовое дно -->
+  <path d="M138 192 Q146 214 168 224 Q200 234 232 224 Q254 214 262 192 Q260 208 240 218 Q200 236 160 218 Q140 208 138 192 Z" fill="#C4622D"/>
+  <!-- крапинки -->
+  <g fill="#B08A5E" opacity=".8">
+    <circle cx="152" cy="142" r="2.5"/><circle cx="244" cy="134" r="2"/><circle cx="162" cy="168" r="2"/>
+    <circle cx="236" cy="172" r="2.5"/>
+  </g>
+  <!-- раф: гладкая молочная пенка -->
+  <ellipse cx="200" cy="112" rx="68" ry="14" fill="#F6EDD8"/>
+  <ellipse cx="200" cy="110" rx="60" ry="11" fill="#FBF5E4"/>
+  <!-- тонкое кофейное колечко -->
+  <ellipse cx="200" cy="110" rx="60" ry="11" fill="none" stroke="#C8963E" stroke-width="2" opacity=".6"/>
+  <!-- какао в центре -->
+  <g fill="#8A5228">
+    <circle cx="200" cy="108" r="4"/><circle cx="192" cy="110" r="3"/><circle cx="208" cy="110" r="3"/>
+    <circle cx="196" cy="106" r="2.5"/><circle cx="204" cy="106" r="2.5"/>
+  </g>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M174 86 Q168 68 174 50"/>
+    <path d="M226 86 Q220 68 226 50"/>
+  </g>
+  <!-- зёрна -->
+  <g>
+    <ellipse cx="108" cy="236" rx="12" ry="8" transform="rotate(-18 108 236)" fill="#6E4426"/>
+    <path d="M101 233 Q108 236 115 233" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <ellipse cx="298" cy="234" rx="12" ry="8" transform="rotate(15 298 234)" fill="#6E4426"/>
+    <path d="M291 231 Q298 234 305 231" stroke="#3E2716" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

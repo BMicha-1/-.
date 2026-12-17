@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Каравай на льняной ткани">
+  <defs>
+    <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B0713D"/>
+      <stop offset="1" stop-color="#8A5228"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L110 0 L30 300 L0 300 Z" fill="#FFF9EA" opacity=".55"/>
+  <ellipse cx="300" cy="70" rx="46" ry="26" fill="#EFE0C8" opacity=".7"/>
+  <ellipse cx="90" cy="60" rx="30" ry="18" fill="#EFE0C8" opacity=".5"/>
+  <!-- стол -->
+  <rect y="215" width="400" height="85" fill="#7A4E30"/>
+  <rect y="215" width="400" height="5" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="70" y1="222" x2="70" y2="300"/>
+    <line x1="185" y1="222" x2="185" y2="300"/>
+    <line x1="300" y1="222" x2="300" y2="300"/>
+  </g>
+  <!-- льняная ткань -->
+  <path d="M60 218 Q80 205 130 208 L270 208 Q330 205 348 220 Q350 238 300 240 L105 242 Q60 242 60 218 Z" fill="#FAF3E7"/>
+  <g fill="#C4622D" opacity=".75">
+    <rect x="95" y="207" width="10" height="34" rx="4"/>
+    <rect x="195" y="206" width="10" height="36" rx="4"/>
+    <rect x="295" y="207" width="10" height="34" rx="4"/>
+  </g>
+  <!-- тень под буханкой -->
+  <ellipse cx="200" cy="216" rx="98" ry="12" fill="#3E2716" opacity=".22"/>
+  <!-- буханка -->
+  <path d="M112 212 C112 148 145 122 200 122 C255 122 288 148 288 212 Z" fill="url(#crust)"/>
+  <!-- припудренная мукой -->
+  <g fill="#FAF3E7" opacity=".8">
+    <ellipse cx="160" cy="152" rx="20" ry="11" transform="rotate(-12 160 152)"/>
+    <ellipse cx="228" cy="142" rx="24" ry="13" transform="rotate(8 228 142)"/>
+    <ellipse cx="192" cy="172" rx="16" ry="9" transform="rotate(-5 192 172)"/>
+    <ellipse cx="252" cy="168" rx="13" ry="8" transform="rotate(14 252 168)"/>
+  </g>
+  <!-- надрезы -->
+  <g stroke="#5C3A21" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85">
+    <path d="M158 138 Q165 148 172 158"/>
+    <path d="M186 131 Q193 141 200 151"/>
+    <path d="M214 131 Q221 141 228 151"/>
+    <path d="M242 138 Q249 148 256 158"/>
+  </g>
+  <!-- корочка снизу -->
+  <path d="M112 212 L288 212" stroke="#6E4426" stroke-width="6" stroke-linecap="round" opacity=".6"/>
+  <!-- колоски -->
+  <g stroke="#8A6247" stroke-width="2.5" fill="none" opacity=".9">
+    <path d="M330 214 Q336 160 332 118"/>
+    <path d="M345 214 Q349 168 348 128"/>
+  </g>
+  <g fill="#C4622D">
+    <ellipse cx="332" cy="112" rx="6" ry="11" transform="rotate(-8 332 112)"/>
+    <ellipse cx="348" cy="122" rx="6" ry="11" transform="rotate(6 348 122)"/>
+    <ellipse cx="326" cy="124" rx="5" ry="9" transform="rotate(-14 326 124)"/>
+    <ellipse cx="354" cy="134" rx="5" ry="9" transform="rotate(10 354 134)"/>
+    <ellipse cx="333" cy="136" rx="5" ry="9" transform="rotate(-6 333 136)"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#9A6236">
+    <circle cx="140" cy="232" r="3"/>
+    <circle cx="158" cy="236" r="2.5"/>
+    <circle cx="256" cy="233" r="3"/>
+    <circle cx="272" cy="237" r="2"/>
+  </g>
+</svg>

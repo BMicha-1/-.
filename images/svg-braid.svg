@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Плетёнка с маком">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <path d="M0 0 L90 0 L22 300 L0 300 Z" fill="#FFF9EA" opacity=".5"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <!-- стол -->
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <g stroke="#5C3A21" opacity=".3" stroke-width="2">
+    <line x1="120" y1="220" x2="120" y2="300"/><line x1="250" y1="220" x2="250" y2="300"/>
+  </g>
+  <!-- пергамент -->
+  <path d="M80 216 Q72 168 120 142 Q180 118 280 124 Q340 130 342 176 Q344 226 280 234 Q170 244 120 238 Q84 236 80 216 Z" fill="#EAD9BC"/>
+  <g stroke="#D9BE96" stroke-width="2.5" fill="none" opacity=".8" stroke-linecap="round">
+    <path d="M110 150 Q140 166 148 200"/><path d="M310 146 Q326 164 322 192"/>
+  </g>
+  <ellipse cx="200" cy="216" rx="100" ry="12" fill="#3E2716" opacity=".14"/>
+  <!-- плетёнка -->
+  <path d="M110 208 C110 158 145 132 200 132 C255 132 290 158 290 208 Z" fill="#B0713D"/>
+  <!-- переплетение -->
+  <g stroke="#8A5228" stroke-width="7" fill="none" stroke-linecap="round" opacity=".8">
+    <path d="M130 196 Q145 168 170 186 Q190 202 165 212"/>
+    <path d="M165 160 Q188 148 208 172 Q224 192 200 206"/>
+    <path d="M210 142 Q235 140 250 166 Q260 186 238 200"/>
+    <path d="M258 158 Q276 174 272 198"/>
+  </g>
+  <!-- блик -->
+  <path d="M160 148 Q200 138 240 148" stroke="#D89B60" stroke-width="7" fill="none" stroke-linecap="round" opacity=".7"/>
+  <!-- мак -->
+  <g fill="#5C3A21">
+    <circle cx="160" cy="180" r="3"/><circle cx="185" cy="172" r="3.5"/><circle cx="212" cy="165" r="3"/><circle cx="238" cy="168" r="3.5"/>
+    <circle cx="176" cy="195" r="3"/><circle cx="205" cy="188" r="3"/><circle cx="228" cy="182" r="3"/><circle cx="255" cy="178" r="3"/>
+    <circle cx="145" cy="190" r="2.5"/><circle cx="268" cy="188" r="2.5"/><circle cx="192" cy="158" r="2.5"/><circle cx="222" cy="146" r="3"/>
+  </g>
+  <!-- крошки -->
+  <g fill="#9A6236">
+    <circle cx="150" cy="230" r="3"/><circle cx="176" cy="234" r="2.5"/><circle cx="246" cy="228" r="3"/>
+  </g>
+</svg>

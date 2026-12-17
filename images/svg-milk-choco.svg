@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Молочный шоколад в кремовой кружке">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="222" rx="90" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- кремовая кружка -->
+  <path d="M130 110 Q130 200 158 218 Q200 238 242 218 Q270 200 270 110 Z" fill="#FAF3E7"/>
+  <path d="M270 130 Q296 128 292 158 Q288 184 264 188" stroke="#FAF3E7" stroke-width="13" fill="none" stroke-linecap="round"/>
+  <!-- терракотовое дно -->
+  <path d="M136 190 Q144 214 166 224 Q200 236 234 224 Q256 214 264 190 Q262 206 242 218 Q200 238 158 218 Q138 206 136 190 Z" fill="#C4622D"/>
+  <!-- крапинки -->
+  <g fill="#B08A5E" opacity=".8">
+    <circle cx="150" cy="140" r="2.5"/><circle cx="246" cy="132" r="2"/><circle cx="160" cy="166" r="2"/>
+    <circle cx="238" cy="172" r="2.5"/><circle cx="200" cy="120" r="2"/>
+  </g>
+  <!-- молочный шоколад -->
+  <ellipse cx="200" cy="110" rx="70" ry="15" fill="#A5703E"/>
+  <ellipse cx="200" cy="108" rx="62" ry="12" fill="#BC8449"/>
+  <!-- лёгкий блик -->
+  <ellipse cx="176" cy="106" rx="16" ry="5" fill="#D09A5C" opacity=".8"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M172 84 Q166 66 172 48"/>
+    <path d="M200 78 Q194 56 200 36"/>
+    <path d="M228 84 Q222 66 228 48"/>
+  </g>
+  <!-- зёрна какао -->
+  <g>
+    <ellipse cx="300" cy="236" rx="13" ry="9" transform="rotate(-20 300 236)" fill="#6E4426"/>
+    <path d="M292 232 Q300 236 308 232" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="326" cy="252" rx="13" ry="9" transform="rotate(25 326 252)" fill="#6E4426"/>
+    <path d="M318 248 Q326 252 334 248" stroke="#3E2716" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+</svg>

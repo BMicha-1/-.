@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Флэт уайт в гладкой белой чашке без ручки">
+  <rect width="400" height="300" fill="#F3E7D3"/>
+  <ellipse cx="300" cy="60" rx="42" ry="22" fill="#EFE0C8" opacity=".6"/>
+  <rect y="212" width="400" height="88" fill="#7A4E30"/>
+  <rect y="212" width="400" height="4" fill="#5C3A21"/>
+  <ellipse cx="200" cy="220" rx="88" ry="12" fill="#3E2716" opacity=".16"/>
+  <!-- минималистичная белая чашка без ручки -->
+  <path d="M140 128 Q140 198 168 214 Q200 230 232 214 Q260 198 260 128 Z" fill="#FFFFFF"/>
+  <!-- слегка сужающееся основание -->
+  <path d="M146 192 Q154 210 174 218 Q200 228 226 218 Q246 210 254 192 Q252 208 232 214 Q200 230 168 214 Q148 208 146 192 Z" fill="#FAF3E7"/>
+  <!-- блик -->
+  <path d="M152 142 Q150 176 158 194" stroke="#FFFFFF" stroke-width="8" fill="none" stroke-linecap="round" opacity=".9"/>
+  <!-- бледный молочный напиток -->
+  <ellipse cx="200" cy="128" rx="60" ry="13" fill="#F6EDD8"/>
+  <ellipse cx="200" cy="126" rx="52" ry="10" fill="#FBF5E4"/>
+  <!-- круговой узор пенки -->
+  <ellipse cx="200" cy="126" rx="20" ry="4.5" fill="#FFFFFF"/>
+  <ellipse cx="200" cy="126" rx="10" ry="2.5" fill="#F6EDD8"/>
+  <!-- кофейное колечко -->
+  <ellipse cx="200" cy="126" rx="52" ry="10" fill="none" stroke="#C8963E" stroke-width="1.8" opacity=".5"/>
+  <!-- пар -->
+  <g stroke="#CBB89E" stroke-width="4" fill="none" stroke-linecap="round" opacity=".7">
+    <path d="M176 102 Q170 84 176 66"/>
+    <path d="M224 102 Q218 84 224 66"/>
+  </g>
+</svg>
