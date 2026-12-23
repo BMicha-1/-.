@@ -853,20 +853,23 @@ footer p{font-size:14.5px}
 
   /* ================= Фоновая музыка (зацикленная) ================= */
   var bgAudio = new Audio('audio/morning-feast_93960.mp3');
+  bgAudio.autoplay = true;
   bgAudio.loop = true;                 /* перезапуск по окончании */
   bgAudio.volume = 0.12;               /* тише эффектов */
 
-  /* Браузеры запрещают автозапуск звука: стартуем при первом взаимодействии */
+  /* Запускаем музыку при открытии; если браузер блокирует автозапуск — при взаимодействии */
   function startBgMusic(){
     if (!soundOn) return;
-    bgAudio.play().catch(function(){});
-    document.removeEventListener('click', startBgMusic);
-    document.removeEventListener('keydown', startBgMusic);
-    document.removeEventListener('touchstart', startBgMusic);
+    bgAudio.play().then(function(){
+      document.removeEventListener('click', startBgMusic);
+      document.removeEventListener('keydown', startBgMusic);
+      document.removeEventListener('touchstart', startBgMusic);
+    }).catch(function(){});
   }
   document.addEventListener('click', startBgMusic);
   document.addEventListener('keydown', startBgMusic);
   document.addEventListener('touchstart', startBgMusic);
+  startBgMusic();
 
   function ctx(){
     if (!actx) actx = new (window.AudioContext || window.webkitAudioContext)();
